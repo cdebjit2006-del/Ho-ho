@@ -1,0 +1,39 @@
+body {
+    font-family: 'Comic Sans MS', cursive, sans-serif;
+    text-align: center;
+    background: #ffe6e6;
+    color: #b30059;
+    padding-top: 100px;
+}
+
+.container {
+    background: #fff0f5;
+    border: 3px dashed #ff66b2;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    margin: auto;
+}
+
+h1 { font-size: 2.5rem; }
+h2 { font-size: 2rem; margin-top: 0; }
+
+button {
+    padding: 12px 24px;
+    font-size: 1.2rem;
+    margin: 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+#yesBtn {
+    background: #ff66b2;
+    color: white;
+}
+
+#noBtn {
+    background: #ff9999;
+    color: white;
+}
